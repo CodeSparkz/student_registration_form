@@ -1,0 +1,67 @@
+:root {
+    --accent: #e67e22;
+    --dark: #2c3e50;
+    --light: #ecf0f1;
+    --error: #e74c3c;
+    --card-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    margin: 0;
+    padding: 40px 20px;
+    color: var(--dark);
+}
+
+.app-container { max-width: 1000px; margin: 0 auto; }
+
+.form-header { text-align: center; margin-bottom: 40px; }
+.form-header h2 { font-family: 'Playfair Display', serif; font-size: 2.5rem; color: var(--dark); margin: 0; }
+
+.layout-grid { display: grid; grid-template-columns: 400px 1fr; gap: 30px; align-items: start; }
+
+.glass-card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: var(--card-shadow);
+}
+
+.field { margin-bottom: 20px; }
+label { font-weight: 700; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 8px; }
+
+input[type="text"], input[type="number"], input[type="email"] {
+    width: 100%; padding: 12px; border: 2px solid #ddd; border-radius: 8px; box-sizing: border-box; transition: 0.3s;
+}
+
+input:focus { border-color: var(--accent); outline: none; }
+
+.options-row { display: flex; gap: 15px; background: #f9f9f9; padding: 10px; border-radius: 8px; font-size: 0.9rem; }
+
+.error { color: var(--error); font-size: 0.75rem; font-weight: 700; display: block; margin-top: 5px; }
+
+.submit-btn {
+    width: 100%; background: var(--dark); color: white; border: none; padding: 15px; border-radius: 8px;
+    font-weight: 700; cursor: pointer; transition: 0.3s;
+}
+
+.submit-btn:hover { background: var(--accent); }
+
+/* Information Blocks Styles [cite: 33] */
+.student-block {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    border-right: 6px solid var(--accent);
+    box-shadow: var(--card-shadow);
+    animation: slideIn 0.4s ease-out;
+}
+
+@keyframes slideIn { from { opacity: 0; transform: translateX(20px); } to { opacity: 1; transform: translateX(0); } }
+
+.student-block p { margin: 5px 0; font-size: 0.95rem; }
+.student-block strong { color: var(--accent); }
+
+@media (max-width: 900px) { .layout-grid { grid-template-columns: 1fr; } }

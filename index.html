@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Enrollment System</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <div class="form-header">
+            <h2>University Registrar</h2>
+            <p>Complete all fields to register the student profile.</p>
+        </div>
+
+        <div class="layout-grid">
+            <div class="glass-card">
+                <form id="studentRegistrationForm">
+                    <div class="field">
+                        <label>Full Name</label>
+                        <input type="text" id="stdName" placeholder="e.g. Maham Rasheed">
+                        <small class="error" id="nameError"></small>
+                    </div>
+
+                    <div class="row">
+                        <div class="field">
+                            <label>Age</label>
+                            <input type="number" id="stdAge" placeholder="18-60">
+                            <small class="error" id="ageError"></small>
+                        </div>
+                        <div class="field">
+                            <label>Email Address</label>
+                            <input type="email" id="stdEmail" placeholder="maham@example.com">
+                            <small class="error" id="emailError"></small>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label>Gender</label>
+                        <div class="options-row">
+                            <label class="radio-label"><input type="radio" name="gender" value="Male"> Male</label>
+                            <label class="radio-label"><input type="radio" name="gender" value="Female"> Female</label>
+                        </div>
+                        <small class="error" id="genderError"></small>
+                    </div>
+
+                    <div class="field">
+                        <label>Courses</label>
+                        <div class="options-row">
+                            <label><input type="checkbox" name="course" value="HTML"> HTML</label>
+                            <label><input type="checkbox" name="course" value="CSS"> CSS</label>
+                            <label><input type="checkbox" name="course" value="JavaScript"> JavaScript</label>
+                        </div>
+                        <small class="error" id="courseError"></small>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Register Student</button>
+                </form>
+            </div>
+
+            <div class="records-container">
+                <h3>Registered Students</h3>
+                <div id="studentCardsWrapper">
+                    </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
